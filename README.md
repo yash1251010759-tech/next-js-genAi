@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Next.js AI Chatbot
 
-## Getting Started
+An AI-powered chatbot built using **Next.js, React, TypeScript, and AI integration**. This project allows users to enter prompts and receive AI-generated responses through a simple and interactive chat interface.
 
-First, run the development server:
+## 🚀 Features
+
+- Interactive chatbot interface.
+- Send prompts and receive AI-generated responses.
+- Server Actions for handling AI requests.
+- Keyboard support to send messages using Enter.
+- Responsive user interface.
+- Built with TypeScript for type safety.
+
+## 🛠️ Tech Stack
+
+- **Next.js** – React framework.
+- **React** – UI development.
+- **TypeScript** – Type safety.
+- **Tailwind CSS** – Styling (if configured).
+- **AI API** – AI-powered text generation.
+
+## 📂 Project Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/nextjs-ai-chatbot.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd nextjs-ai-chatbot
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the root directory and add your required API key.
+
+```env
+AI_API_KEY=your_api_key_here
+```
+
+*Use the actual environment variable name expected by your AI integration.*
+
+### 5. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📸 Screenshots
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Add screenshots of your chatbot interface here.
 
-## Learn More
+## 📌 Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- Chat history functionality.
+- Multiple conversation support.
+- Improved UI and animations.
+- Streaming AI responses.
+- User authentication.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 👨‍💻 Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Yash Khode**
 
-## Deploy on Vercel
+GitHub: [@yash1251010759-tech](https://github.com/yash1251010759-tech)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⭐ If you like this project, consider giving it a star!
